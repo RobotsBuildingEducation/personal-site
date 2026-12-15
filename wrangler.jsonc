@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sheilfer",
+  "account_id": "cfe53a18a4894aa8e5c2fe91af905d8a",
+  "compatibility_date": "2026-12-14",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "sheilfer.com", "custom_domain": true }]
+}
